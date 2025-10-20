@@ -19,7 +19,6 @@ Build/
 
 # 平台相关
 Platforms/
-Plugins/
 
 # 编译输出
 *.exe
