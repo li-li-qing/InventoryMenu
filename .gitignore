@@ -1,0 +1,29 @@
+# Unreal Engine 生成的临时文件
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.sln
+*.suo
+*.user
+*.userosscache
+
+# Visual Studio 文件
+.vs/
+*.VC.db
+*.opendb
+
+# Rider 文件
+.idea/
+
+# 平台相关
+Platforms/
+Plugins/
+
+# 编译输出
+*.exe
+*.dll
+*.lib
+*.a
+*.so
